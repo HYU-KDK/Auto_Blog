@@ -1,0 +1,39 @@
+# 의존성
+node_modules/
+
+# 빌드 산출물
+build/
+dist/
+dist-server/
+release/
+
+# 테스트
+coverage/
+
+# 환경변수 (API 키 포함)
+.env*
+!.env.example
+
+# 사용자 데이터 (API 키, 개인정보 포함)
+config.json
+history.json
+
+# 브라우저 프로필 (네이버 세션 정보)
+naver_profile/
+
+# 캐시 / 로그 / 임시파일
+*.log
+naver_templates_dump.html
+debug_*.png
+generated_images/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+.idea/
+
+# Claude Code 내부 지침
+CLAUDE.md
